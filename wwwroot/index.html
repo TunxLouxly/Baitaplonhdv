@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đăng nhập - Quản lý bán lẻ & kho</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="dn"><div class="hop"><h3 style="text-align:center;margin-bottom:4px">Quản lý bán lẻ & kho</h3>
+<p style="text-align:center;color:#64748b;margin-top:0">Đăng nhập hệ thống POS + Kho</p>
+<label>Tên đăng nhập</label><input id="u" value="admin"><label>Mật khẩu</label><input id="p" type="password" value="123456">
+<label>Vai trò (demo)</label><select id="r"></select><p id="loi" style="color:#dc2626;margin:0 0 8px"></p>
+<button class="btn" style="width:100%" id="vao">Đăng nhập</button>
+<p style="font-size:12px;color:#64748b">Bản web tĩnh: chọn tài khoản để xem menu theo vai trò. Khi có API sẽ đăng nhập thật bằng JWT.</p></div>
+<script src="js/du-lieu.js"></script><script src="main.js"></script>
+<script>
+const r=document.getElementById('r'),u=document.getElementById('u');
+NGUOI_DUNG.forEach(n=>r.innerHTML+=`<option value="${n.ten_dang_nhap}">${VAI_TRO[n.vai_tro]} (${n.ten_dang_nhap})</option>`);
+r.onchange=()=>u.value=r.value;
+document.getElementById('vao').onclick=()=>{
+  const n=NGUOI_DUNG.find(x=>x.ten_dang_nhap===u.value.trim());
+  if(!n||!document.getElementById('p').value){document.getElementById('loi').textContent='Sai tên đăng nhập hoặc mật khẩu';return;}
+  sessionStorage.setItem('nd',JSON.stringify(n));location.href='tong-quan.html';};
+</script></body></html>

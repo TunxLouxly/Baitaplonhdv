@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\BTHDH\\HDV\\",
+  "WorkspaceRootPath": "C:\\Users\\MY PC\\OneDrive\\Ta\u0300i li\u00EA\u0323u\\B\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\HDV\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\bthdh\\hdv\\hdv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\users\\my pc\\onedrive\\ta\u0300i li\u00EA\u0323u\\b\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\hdv\\hdv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|solutionrelative:hdv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\bthdh\\hdv\\hdv\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\users\\my pc\\onedrive\\ta\u0300i li\u00EA\u0323u\\b\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\hdv\\hdv\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|solutionrelative:hdv\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\bthdh\\hdv\\hdv\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\users\\my pc\\onedrive\\ta\u0300i li\u00EA\u0323u\\b\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\hdv\\hdv\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|solutionrelative:hdv\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
@@ -28,9 +28,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\BTHDH\\HDV\\HDV\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\MY PC\\OneDrive\\Ta\u0300i li\u00EA\u0323u\\B\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\HDV\\HDV\\Program.cs",
               "RelativeDocumentMoniker": "HDV\\Program.cs",
-              "ToolTip": "C:\\BTHDH\\HDV\\HDV\\Program.cs",
+              "ToolTip": "C:\\Users\\MY PC\\OneDrive\\Ta\u0300i li\u00EA\u0323u\\B\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\HDV\\HDV\\Program.cs",
               "RelativeToolTip": "HDV\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -41,27 +41,25 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\BTHDH\\HDV\\HDV\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\MY PC\\OneDrive\\Ta\u0300i li\u00EA\u0323u\\B\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\HDV\\HDV\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "HDV\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\BTHDH\\HDV\\HDV\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\MY PC\\OneDrive\\Ta\u0300i li\u00EA\u0323u\\B\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\HDV\\HDV\\Properties\\launchSettings.json",
               "RelativeToolTip": "HDV\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-23T13:56:37.863Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-23T13:56:37.863Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\BTHDH\\HDV\\HDV\\Controllers\\WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\MY PC\\OneDrive\\Ta\u0300i li\u00EA\u0323u\\B\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\HDV\\HDV\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "HDV\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\BTHDH\\HDV\\HDV\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\MY PC\\OneDrive\\Ta\u0300i li\u00EA\u0323u\\B\u00E0i t\u1EADp l\u1EDBn h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\HDV\\HDV\\Controllers\\WeatherForecastController.cs",
               "RelativeToolTip": "HDV\\Controllers\\WeatherForecastController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T13:56:13.656Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-23T13:56:13.656Z"
             }
           ]
         }

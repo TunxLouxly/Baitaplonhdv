@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\BTHDH\\HDV\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\bthdh\\hdv\\hdv\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|solutionrelative:hdv\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\bthdh\\hdv\\hdv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|solutionrelative:hdv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\bthdh\\hdv\\hdv\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|solutionrelative:hdv\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|c:\\bthdh\\hdv\\hdv\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1947134C-9192-48F0-8F3C-9C347611038C}|HDV\\HDV.csproj|solutionrelative:hdv\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,6 +27,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\BTHDH\\HDV\\HDV\\Program.cs",
+              "RelativeDocumentMoniker": "HDV\\Program.cs",
+              "ToolTip": "C:\\BTHDH\\HDV\\HDV\\Program.cs",
+              "RelativeToolTip": "HDV\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:55:52.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\BTHDH\\HDV\\HDV\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "HDV\\Properties\\launchSettings.json",
@@ -41,7 +58,7 @@
               "RelativeDocumentMoniker": "HDV\\Controllers\\WeatherForecastController.cs",
               "ToolTip": "C:\\BTHDH\\HDV\\HDV\\Controllers\\WeatherForecastController.cs",
               "RelativeToolTip": "HDV\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-23T13:56:13.656Z",
               "EditorCaption": ""
