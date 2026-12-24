@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Đang tải...</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<script src="js/du-lieu.js"></script><script src="main.js"></script>
+<script>
+
+const nd=khung('san-pham.html','Sản phẩm'); const sua=['QUAN_TRI','THU_KHO'].includes(nguoiDung().vai_tro);
+nd.innerHTML='<div class="the" id="b"></div>';
+const cot=[{k:'ma_sku',t:'SKU',sx:1},{k:'ma_vach',t:'Mã vạch'},{k:'ten',t:'Tên sản phẩm',sx:1},{k:'nhom',t:'Nhóm'},{k:'don_vi_tinh',t:'ĐVT'},
+ {k:'gia_von',t:'Giá vốn',s:1,sx:1,f:r=>tien(r.gia_von)},{k:'gia_ban',t:'Giá bán',s:1,sx:1,f:r=>tien(r.gia_ban)},{k:'thue_suat',t:'VAT',s:1,f:r=>r.thue_suat+'%'},
+ {k:'ton',t:'Tồn',s:1,sx:1,f:r=>{const t=r.ton,c=t<=r.ton_toi_thieu;return c?nhan(t+' ⚠','de'):t;}}];
+SAN_PHAM.forEach(s=>s.ton=tonSP(s));
+function form(i){const s=i>=0?SAN_PHAM[i]:{};const h=hop(`<h3>${i>=0?'Sửa':'Thêm'} sản phẩm</h3><div class="f">
+ <div><label>Mã SKU</label><input id="a1" value="${s.ma_sku||''}"></div><div><label>Mã vạch</label><input id="a2" value="${s.ma_vach||''}"></div>
+ <div class="r"><label>Tên sản phẩm</label><input id="a3" value="${s.ten||''}"></div>
+ <div><label>Nhóm</label><select id="a4">${DANH_MUC.map(d=>`<option ${d.ten===s.nhom?'selected':''}>${d.ten}</option>`).join('')}</select></div><div><label>Đơn vị tính</label><input id="a5" value="${s.don_vi_tinh||''}"></div>
+ <div><label>Giá vốn</label><input id="a6" type="number" value="${s.gia_von||''}"></div><div><label>Giá bán (đã gồm VAT)</label><input id="a7" type="number" value="${s.gia_ban||''}"></div>
+ <div><label>Thuế VAT (%)</label><select id="a8">${THUE.map(t=>`<option ${t.thue_suat===s.thue_suat?'selected':''}>${t.thue_suat}</option>`).join('')}</select></div><div><label>Tồn tối thiểu</label><input id="a9" type="number" value="${s.ton_toi_thieu||0}"></div></div>
+ <p id="e" style="color:#dc2626"></p><div class="phan"><button class="btn phu" onclick="dongHop(this)">Huỷ</button><button class="btn" id="luu">Lưu</button></div>`);
+ h.querySelector('#luu').onclick=()=>{const v=k=>h.querySelector('#'+k).value.trim();
+  if(!v('a1')||!v('a3')||!(+v('a7')>0)){h.querySelector('#e').textContent='Cần nhập SKU, tên và giá bán > 0';return;}
+  if(SAN_PHAM.some((x,j)=>j!==i&&x.ma_sku===v('a1'))){h.querySelector('#e').textContent='SKU đã tồn tại';return;}
+  const o={...s,ma_sku:v('a1'),ma_vach:v('a2'),ten:v('a3'),nhom:v('a4'),don_vi_tinh:v('a5'),gia_von:+v('a6'),gia_ban:+v('a7'),thue_suat:+v('a8'),ton_toi_thieu:+v('a9'),lo:s.lo||[],ton:s.lo?tonSP(s):0};
+  if(i>=0)SAN_PHAM[i]=o;else SAN_PHAM.push(o); h.remove(); t.ve();};}
+const t=bangDuLieu(document.getElementById('b'),cot,SAN_PHAM,{tim:['ma_sku','ma_vach','ten'],loc:{k:'nhom',nhan:'Nhóm',giaTri:[...new Set(SAN_PHAM.map(s=>s.nhom))]},ten:'san-pham',
+ nut:sua?'<button class="btn" onclick="form(-1)">+ Thêm sản phẩm</button><button class="btn phu" onclick="nhapExcel()">Nhập từ Excel/CSV</button>':'',
+ hanhDong:sua?(r,i)=>`<button class="btn phu nho" onclick="form(${i})">Sửa</button> <button class="btn do nho" onclick="if(confirm('Xoá mềm sản phẩm này?')){SAN_PHAM.splice(${i},1);t.ve();}">Xoá</button>`:null});
+function nhapExcel(){hop(`<h3>Nhập sản phẩm từ file Excel/CSV</h3><p>File mẫu gồm các cột: <b>ma_sku, ma_vach, ten, nhom, don_vi_tinh, gia_von, gia_ban, thue_suat, ton_toi_thieu</b>.</p>
+<p><button class="btn phu" onclick="mau()">Tải file mẫu (.csv)</button></p><input type="file" accept=".csv,.xlsx"><p style="color:#64748b">Ở bản có backend, file sẽ được gửi lên API để kiểm tra và nhập hàng loạt.</p>
+<div class="phan"><button class="btn" onclick="dongHop(this)">Đóng</button></div>`);}
+function mau(){xuatCSV('mau-nhap-san-pham',[{k:'ma_sku',t:'ma_sku'},{k:'ma_vach',t:'ma_vach'},{k:'ten',t:'ten'},{k:'nhom',t:'nhom'},{k:'don_vi_tinh',t:'don_vi_tinh'},{k:'gia_von',t:'gia_von'},{k:'gia_ban',t:'gia_ban'},{k:'thue_suat',t:'thue_suat'},{k:'ton_toi_thieu',t:'ton_toi_thieu'}],
+ [{ma_sku:'SKU00099',ma_vach:'8930000000999',ten:'Sản phẩm ví dụ',nhom:'Đồ uống',don_vi_tinh:'chai',gia_von:10000,gia_ban:14000,thue_suat:8,ton_toi_thieu:10}]);}
+
+</script></body></html>

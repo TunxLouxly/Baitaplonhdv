@@ -360,3 +360,17 @@ Tên bảng và cột đều bằng tiếng Việt không dấu. Bên dưới l�
 | sales_return_items | chi_tiet_tra_hang |
 | invoices | hoa_don_vat |
 | payments | thanh_toan |
+
+## Bổ sung theo yêu cầu mới (file 05_bo_sung_yeu_cau_moi.sql)
+
+| Bảng / đối tượng | Ý nghĩa | Yêu cầu của giảng viên |
+|---|---|---|
+| nguoi_dung.bat_2fa, khoa_bi_mat_2fa | Bật xác thực 2 bước (tuỳ chọn) | Xác thực 2 bước |
+| dat_lai_mat_khau | Token đặt lại mật khẩu qua email, có hạn, dùng một lần | Đặt lại mật khẩu |
+| thong_bao | Thông báo trong ứng dụng (tồn thấp, sắp hết hạn) | Thông báo in-app |
+| hang_doi_tac_vu | Hàng đợi job: GUI_EMAIL, XUAT_BAO_CAO; trạng thái CHO, DANG_CHAY, XONG, LOI; thử lại tối đa 3 lần | Hàng đợi tác vụ |
+| lich_su_phien_ban | Lưu giá cũ/mới dạng JSON mỗi khi đổi giá bán, giá vốn (trigger trg_san_pham_phien_ban) | Versioning cơ bản |
+| sp_ThongBao_QuetCanhBao | Quét tồn thấp/sắp hết hạn, tạo thông báo, xếp job gửi email | Thông báo email |
+| sp_HangDoi_LayViec, sp_HangDoi_HoanTat | Worker lấy job và báo kết quả | Hàng đợi tác vụ |
+
+Đã có từ trước: audit log (`nhat_ky`), xoá mềm (`da_xoa`), seed dữ liệu, RBAC (4 vai trò).
