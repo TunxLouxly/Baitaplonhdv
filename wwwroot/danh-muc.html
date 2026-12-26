@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Đang tải...</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<script src="js/du-lieu.js"></script><script src="main.js"></script>
+<script>
+
+const nd=khung('danh-muc.html','Danh mục');
+const BANG={
+ 'Nhóm sản phẩm':{d:DANH_MUC,c:[{k:'id',t:'Mã'},{k:'ten',t:'Tên nhóm',sx:1},{k:'cha',t:'Nhóm cha'}]},
+ 'Nhà cung cấp':{d:NHA_CUNG_CAP,c:[{k:'ma',t:'Mã'},{k:'ten',t:'Tên nhà cung cấp',sx:1},{k:'ma_so_thue',t:'Mã số thuế'},{k:'so_dien_thoai',t:'Điện thoại'},{k:'cong_no',t:'Công nợ',s:1,sx:1,f:r=>tien(r.cong_no)}]},
+ 'Khách hàng':{d:KHACH_HANG,c:[{k:'ma',t:'Mã'},{k:'ten',t:'Tên khách',sx:1},{k:'so_dien_thoai',t:'Điện thoại'},{k:'dia_chi',t:'Địa chỉ'},{k:'cong_no',t:'Công nợ',s:1,sx:1,f:r=>tien(r.cong_no)}]},
+ 'Thuế VAT':{d:THUE,c:[{k:'id',t:'Mã'},{k:'ten',t:'Tên mức thuế'},{k:'thue_suat',t:'Thuế suất (%)',s:1}]}};
+nd.innerHTML='<div class="the"><div class="tab" id="tb"></div><div id="b"></div></div>';
+function chon(k){document.querySelectorAll('#tb button').forEach(b=>b.classList.toggle('on',b.textContent===k));const x=BANG[k];
+ bangDuLieu(document.getElementById('b'),x.c,x.d,{ten:k.replace(/ /g,'-').toLowerCase(),nut:`<button class="btn" onclick="them('${k}')">+ Thêm</button>`});}
+function them(k){const x=BANG[k];const h=hop(`<h3>Thêm - ${k}</h3><div class="f">${x.c.filter(c=>c.k!=='id'&&c.k!=='cong_no').map(c=>`<div><label>${c.t}</label><input data-k="${c.k}"></div>`).join('')}</div><div class="phan"><button class="btn phu" onclick="dongHop(this)">Huỷ</button><button class="btn" id="l">Lưu</button></div>`);
+ h.querySelector('#l').onclick=()=>{const o={id:x.d.length+1,cong_no:0};h.querySelectorAll('input').forEach(i=>o[i.dataset.k]=i.value);if(!o.ten){alert('Cần nhập tên');return;}x.d.push(o);h.remove();chon(k);};}
+Object.keys(BANG).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>chon(k);document.getElementById('tb').appendChild(b);});chon('Nhóm sản phẩm');
+
+</script></body></html>
